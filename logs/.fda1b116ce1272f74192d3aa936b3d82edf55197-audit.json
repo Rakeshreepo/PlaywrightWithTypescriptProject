@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "logs\\.fda1b116ce1272f74192d3aa936b3d82edf55197-audit.json",
+    "files": [
+        {
+            "date": 1754043297294,
+            "name": "logs\\eneco-2025-08-01-15.log",
+            "hash": "d59ddf5c8bc2d7d9ed721d0e2a5bc84e7f91180fecfc0323f21c0f36e76f2295"
+        }
+    ],
+    "hashType": "sha256"
+}
